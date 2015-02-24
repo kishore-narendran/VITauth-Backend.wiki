@@ -1,6 +1,8 @@
+```
 {
   "cnum": 1234,
   "title": "Computer Networks",
   "type": "Theory Only",
   "students": ["11BCE0094", "11BCE0350", "11BCE0260"]
 }
+```
