@@ -3,7 +3,7 @@
   "semester": "WS",
   "exam": "CAT1",
   "slot": "A1",
-  "room": "SJT 121",
+  "venue": "SJT 121",
   "time": "forenoon",
   "classes": [
     {
