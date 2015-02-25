@@ -17,9 +17,9 @@
     {
       "cnum": 1235,
       "students": [
-        {"regno": "11BCE0354", "debarred": false, "seat": "L1"},
-        {"regno": "11BCE0088", "debarred": false, "seat": "L2"},
-        {"regno": "11BCE0375", "debarred": true, "seat": "L3"}
+        {"regno": "11BCE0354", "debarred": false, "seat": "R!"},
+        {"regno": "11BCE0088", "debarred": false, "seat": "R2"},
+        {"regno": "11BCE0375", "debarred": true, "seat": "R3"}
       ]
     }
   ]
